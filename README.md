@@ -11,7 +11,7 @@
 
 
 ### <img src="https://itsvg.in/favicon.ico" width="16px" />  Portfolio 
-[Vishwa Gaurav - Portfolio](https://akhilesh-kumar.netlify.app/) ,
+[Akhilesh kumar- Portfolio](https://akhilesh-kumar.netlify.app/) ,
 </> and Crafted with 💛 by Vishwa Gaurav
 
 <p align="right">
